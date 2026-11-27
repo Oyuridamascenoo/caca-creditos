@@ -1,0 +1,3 @@
+interface:
+  display_name: "CAÇA CRÉDITOS"
+  short_description: "Verifica benefícios que custeiam Claude Code ou Codex"
